@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sap-successfactors-tools",
+  "version": "1.0.0",
+  "description": "SAP SuccessFactors tools and skills for Claude Code",
+  "owner": {
+    "name": "Shakti Barath",
+    "email": "shakti.barath@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "sf-metadata-parser",
+      "description": "Parse SAP SuccessFactors OData $metadata XML into Excel data dictionaries, comparison reports, and documentation",
+      "source": ".",
+      "category": "enterprise",
+      "tags": [
+        "sap",
+        "successfactors",
+        "odata",
+        "metadata",
+        "hr",
+        "hcm",
+        "data-dictionary",
+        "employee-central"
+      ]
+    }
+  ]
+}

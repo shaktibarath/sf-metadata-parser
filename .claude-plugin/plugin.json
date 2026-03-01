@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "sf-metadata-parser",
+  "version": "1.0.0",
+  "description": "Parse SAP SuccessFactors OData $metadata XML into user-friendly Excel data dictionaries, Word reports, CSV exports, HTML interactive views, and instance comparison reports. Built for SF consultants, admins, and integration teams.",
+  "author": {
+    "name": "Shakti Barath",
+    "email": "shakti.barath@gmail.com"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/sf-metadata-parser"
+  ]
+}
